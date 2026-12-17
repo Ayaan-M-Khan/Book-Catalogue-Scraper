@@ -1,8 +1,8 @@
 # Book Catalogue Scraper
 
-The project version is in [VERSION](VERSION).
-
 A Python exercise that reads the first page of the [Books to Scrape](https://books.toscrape.com/) practice catalogue and exports book titles and prices to a CSV.
+
+[Source release v0.1.0](https://github.com/Ayaan-M-Khan/Book-Catalogue-Scraper/releases/tag/v0.1.0) · [Version file](VERSION)
 
 ## Run locally
 
